@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![unsolved-science PR #4279](https://img.shields.io/badge/unsolved--science-PR%20%234279-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4279)
 
 This repository resolves in the negative **Question 8.9** from Emilio A. Lauret and Benjamin Linowitz, *The spectral geometry of hyperbolic and spherical manifolds: analogies and open problems* ([arXiv:2305.10950](https://arxiv.org/abs/2305.10950) / *New York J. Math.* 30 (2024), 682–721, Subsection 8.4, lines 2224–2228):
 
