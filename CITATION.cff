@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Negative Resolution of Lauret-Linowitz Question 8.9 on Length Spectra and Quotient Commensurability of Spherical Space Forms in Lean 4"
+authors:
+  - alias: sntntHb
+repository-code: "https://github.com/sntntHb/lauret-linowitz-q8-9-quotient-commensurability-lean4"
+license: MIT
+date-released: 2026-12-04
+keywords:
+  - spectral-geometry
+  - length-spectrum
+  - spherical-space-forms
+  - lens-spaces
+  - quotient-commensurability
+  - lean4
+references:
+  - type: article
+    title: "The spectral geometry of hyperbolic and spherical manifolds: analogies and open problems"
+    authors:
+      - family-names: Lauret
+        given-names: Emilio A.
+      - family-names: Linowitz
+        given-names: Benjamin
+    year: 2023
+    identifiers:
+      - type: arxiv
+        value: "2305.10950"

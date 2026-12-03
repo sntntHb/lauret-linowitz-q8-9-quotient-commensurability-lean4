@@ -1,0 +1,27 @@
+{
+  "title": "Negative Resolution of Lauret-Linowitz Question 8.9 on Length Spectra and Quotient Commensurability of Spherical Space Forms (arXiv:2305.10950 in Lean 4)",
+  "upload_type": "software",
+  "description": "Self-contained Lean 4 (v4.36.0, 10,243 lines, zero external imports) formalization and exact Python verification suite refuting Question 8.9 from Lauret and Linowitz, The spectral geometry of hyperbolic and spherical manifolds: analogies and open problems (arXiv:2305.10950, lines 2224-2228): M1 = L(11; 1, 2, 3) and M2 = L(11; 1, 2, 4) have identical geodesic length spectra (both set and multiplicities) and Laplace spectra, yet are non-isometric and not quotient commensurable.",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "spectral geometry",
+    "length spectrum",
+    "spherical space forms",
+    "lens spaces",
+    "quotient commensurability",
+    "Lean 4",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2305.10950",
+      "relation": "isSupplementTo",
+      "scheme": "arxiv"
+    }
+  ]
+}
